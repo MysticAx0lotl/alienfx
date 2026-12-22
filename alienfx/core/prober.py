@@ -53,6 +53,7 @@ import alienfx.core.controller_m17x
 import alienfx.core.controller_m17xr3
 import alienfx.core.controller_17r4
 import alienfx.core.controller_13r3
+import alienfx.core.controller_15r3
 import alienfx.core.controller_17r1
 import alienfx.core.controller_17r3
 import alienfx.core.controller_m18r2

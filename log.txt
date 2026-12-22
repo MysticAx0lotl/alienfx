@@ -1,0 +1,20 @@
+running install
+running build
+running build_py
+running install_lib
+running install_data
+running install_egg_info
+running egg_info
+writing alienfx.egg-info/PKG-INFO
+writing dependency_links to alienfx.egg-info/dependency_links.txt
+writing entry points to alienfx.egg-info/entry_points.txt
+writing requirements to alienfx.egg-info/requires.txt
+writing top-level names to alienfx.egg-info/top_level.txt
+reading manifest file 'alienfx.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'alienfx.egg-info/SOURCES.txt'
+removing '/usr/lib/python3.14/site-packages/alienfx-2.5.0-py3.14.egg-info' (and everything under it)
+Copying alienfx.egg-info to /usr/lib/python3.14/site-packages/alienfx-2.5.0-py3.14.egg-info
+running install_scripts
+Installing alienfx script to /usr/bin
+Installing alienfx-gtk script to /usr/bin
