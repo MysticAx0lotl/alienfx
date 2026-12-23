@@ -1,5 +1,5 @@
 #
-# controller_17r3.py
+# controller_15r3.py
 #
 # Copyright (C) 2013-2014 Ashwin Menon <ashwin.menon@gmail.com>
 # Copyright (C) 2015-2026 Track Master Steve <trackmastersteve@gmail.com>
@@ -28,12 +28,14 @@
 This module provides the following classes:
 AlienFXController17xR3 : 15R3 controller
 """
-
+    
+    """ Specialization of the AlienFxController class for the 15R3 controller.
+    """
 import alienfx.core.controller as alienfx_controller
 
 class AlienFXController15R3(alienfx_controller.AlienFXController):
     
-    """ Specialization of the AlienFxController class for the 17R3 controller.
+    """ Specialization of the AlienFxController class for the 15R3 controller.
     """
     
     # Speed capabilities. The higher the number, the slower the speed of 
