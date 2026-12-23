@@ -121,5 +121,4 @@ class AlienFXController15R3(alienfx_controller.AlienFXController):
             self.STATE_BATTERY_CRITICAL: self.BATTERY_CRITICAL
         }
 
-alienfx_controller.AlienFXController.supported_controllers.append(
-    AlienFXController15R3())
+alienfx_controller.AlienFXController.supported_controllers.append(AlienFXController15R3())

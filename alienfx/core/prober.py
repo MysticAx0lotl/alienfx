@@ -88,7 +88,7 @@ class AlienFXProber(object):
                 return controller
         
         return None
-
+#    
     @staticmethod
     def find_controllers(vendor):
         """Go through the usb-bus and find devices(and most likely controllers) by vendor-id"""
