@@ -28,9 +28,7 @@
 This module provides the following classes:
 AlienFXController17xR3 : 15R3 controller
 """
-    
-    """ Specialization of the AlienFxController class for the 15R3 controller.
-    """
+
 import alienfx.core.controller as alienfx_controller
 
 class AlienFXController15R3(alienfx_controller.AlienFXController):
@@ -41,8 +39,8 @@ class AlienFXController15R3(alienfx_controller.AlienFXController):
     # Speed capabilities. The higher the number, the slower the speed of 
     # blink/morph actions. The min speed is selected by trial and error as 
     # the lowest value that will not result in strange blink/morph behaviour.
-    DEFAULT_SPEED = 200
-    MIN_SPEED = 50
+    DEFAULT_SPEED = 75
+    MIN_SPEED = 1
     
     # Zone codes
     LEFT_KEYBOARD = 0x0004
@@ -73,6 +71,8 @@ class AlienFXController15R3(alienfx_controller.AlienFXController):
     BATTERY_SLEEP = 7
     BATTERY_ON = 8
     BATTERY_CRITICAL = 9
+
+    MYCONTROLLERREV = 2
     
     def __init__(self):
         alienfx_controller.AlienFXController.__init__(self)
@@ -90,20 +90,18 @@ class AlienFXController15R3(alienfx_controller.AlienFXController):
             self.ZONE_RIGHT_KEYBOARD: self.RIGHT_KEYBOARD,
             self.ZONE_RIGHT_SPEAKER: self.RIGHT_SPEAKER,
             self.ZONE_LEFT_SPEAKER: self.LEFT_SPEAKER,
-            self.ZONE_LEFT_DISPLAY: self.LEFT_DISPLAY,
-            self.ZONE_RIGHT_DISPLAY: self.RIGHT_DISPLAY,
             self.ZONE_ALIEN_HEAD: self.ALIEN_HEAD,
             self.ZONE_LOGO: self.LOGO,
             self.ZONE_TOUCH_PAD: self.TOUCH_PAD,
             self.ZONE_MEDIA_BAR: self.MEDIA_BAR,
-            self.ZONE_POWER_BUTTON: self.POWER_BUTTON
+            self.ZONE_POWER_BUTTON: self.POWER_BUTTON,
+            self.ZONE_LEFT_DISPLAY: self.LEFT_DISPLAY,
+            self.ZONE_RIGHT_DISPLAY: self.RIGHT_DISPLAY
         }
         
         # zones that have special behaviour in the different power states
         self.power_zones = [
-            self.ZONE_POWER_BUTTON,
-            # self.ZONE_HDD_LEDS
-            # HDD_LEDS should not be impacted by power state
+            self.ZONE_POWER_BUTTON
         ]
         
         # map the reset names to their codes
